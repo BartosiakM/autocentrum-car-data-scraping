@@ -1,6 +1,21 @@
-## Jak uruchomić
+# AutoCentrum Car Data Scraping
 
-1. Python 3.10+
-2. pip install -r requirements.txt
-3. python main.py
+Project for collecting and preprocessing automotive data from AutoCentrum.
+
+## Features
+- Web scraping automotive data
+- Data cleaning and preprocessing
+- Exporting structured datasets
+- Preparing data for analysis and machine learning
+
+## Tech Stack
+- Python
+- BeautifulSoup / Selenium
+- pandas
+
+## Workflow
+1. Scrape raw data from AutoCentrum
+2. Clean and preprocess collected data
+3. Export structured dataset
+
 
